@@ -4,7 +4,7 @@
 
 Adrián García, Marc Duque, Diego del Castillo
 
-### TIPO DE JUEGO: Runner 2D
+### TIPO DE JUEGO:### Runner 2D
 
 ### MECÁNICAS:
 

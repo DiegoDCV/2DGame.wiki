@@ -1,12 +1,12 @@
 # DODGING FISH
 
-## Don’t fishing
+### Don’t fishing
 
-### Adrián García, Marc Duque, Diego del Castillo
+Adrián García, Marc Duque, Diego del Castillo
 
-## TIPO DE JUEGO: Runner 2D
+### TIPO DE JUEGO: Runner 2D
 
-MECÁNICAS:
+### MECÁNICAS:
 
 Correr (constante)
 Saltar
